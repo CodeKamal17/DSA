@@ -1,9 +1,10 @@
-// Left rotate array by k places
+// Left rotate array by k places (brute force)
 #include<iostream>
 #include<vector>
 using namespace std;
 vector<int> rotateleft(vector<int> &arr, int n, int d)
 {
+    d = d % n;
     int temp[d];
     for(int i=0; i<d; i++)
     {
@@ -51,6 +52,5 @@ int main()
         cout<<rotated_arr[i]<<" ";
     }
     cout<<endl;
-   
     return 0;
 }
