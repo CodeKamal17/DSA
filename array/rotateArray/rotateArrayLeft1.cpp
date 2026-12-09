@@ -1,3 +1,5 @@
+//Left rotate an array by one place
+
 #include<iostream>
 #include<vector>
 using namespace std;
