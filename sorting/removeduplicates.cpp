@@ -38,6 +38,6 @@ int main()
     {
         cout<<arr[i]<<" ";
     }
-    cout<<"Number of unique elements: "<<uniqueCount;
+    cout<<"\nNumber of unique elements: "<<uniqueCount;
     return 0;
 }
