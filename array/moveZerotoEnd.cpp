@@ -2,6 +2,7 @@
 #include<iostream>
 #include<vector>
 using namespace std;
+
 vector<int> moveZerotoEnd(vector<int> &arr, int n)
 {
 	vector<int> temp;
@@ -28,6 +29,7 @@ vector<int> moveZerotoEnd(vector<int> &arr, int n)
 	}
 	return arr;
 }
+
 int main()
 {
 	int size;
