@@ -1,8 +1,9 @@
 // Move Zeros to end (optimal)
 #include<iostream>
 #include<vector>
-#include <algorithm>
+#include <algorithm> //for swap better to use this
 using namespace std;
+
 vector<int> moveZerotoEnd(vector<int> &arr, int n)
 {
 	int j = -1;
@@ -32,6 +33,7 @@ vector<int> moveZerotoEnd(vector<int> &arr, int n)
 	
 	return arr;
 }
+
 int main()
 {
 	int size;
